@@ -1018,13 +1018,13 @@
    "area": 49.78,
    "quartos": 2.0,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e8/e8981361-4644-4ba8-94de-a918f3fdbba5?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/da/da87bc8f-40de-4e78-becf-433731862491?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-14",
-   "ultima_vez": "2026-11-19",
+   "ultima_vez": "2026-11-28",
    "preco_anterior": null,
-   "ativo": false
+   "ativo": true
   },
   "ka-3557024366": {
    "id": "ka-3557024366",
@@ -1068,17 +1068,17 @@
    "titulo": "Wohnen mit Geschichte in Krampnitz",
    "resumo": "Die ersten bezugsfertigen Wohnungen befinden sich in denkmalgeschützen Bestandgebäuden. Die Wohnungen überzeugen mit durchdachten Grundrissen, großzügigen Raumhöhen und einer modernen, hochwertigen Ausstattung. Große Fensterflächen schaffen helle,...",
    "url": "https://www.kleinanzeigen.de/s-anzeige/wohnen-mit-geschichte-in-krampnitz/3557024352-203-7966",
-   "preco": 1098.0,
+   "preco": 1268.0,
    "area": 75.69,
    "quartos": 3.0,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/16/1629dc2e-6a42-4670-a800-baeea09cb221?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/68/68f8baf6-4184-4977-ac0e-b24f8679bba6?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-14",
-   "ultima_vez": "2026-11-19",
-   "preco_anterior": null,
-   "ativo": false
+   "ultima_vez": "2026-11-28",
+   "preco_anterior": 1098.0,
+   "ativo": true
   },
   "ka-3557024376": {
    "id": "ka-3557024376",
@@ -1108,13 +1108,13 @@
    "area": 100.63,
    "quartos": 3.5,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/15/1545efd7-2acc-40e6-8b59-e014065b7ba5?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/71/7155562e-99c1-4be7-b34b-6380cdb19a2a?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-14",
-   "ultima_vez": "2026-11-18",
+   "ultima_vez": "2026-11-28",
    "preco_anterior": null,
-   "ativo": false
+   "ativo": true
   },
   "ka-3557024373": {
    "id": "ka-3557024373",
@@ -1690,7 +1690,7 @@
    "primeira_vez": "2026-11-21",
    "ultima_vez": "2026-11-28",
    "preco_anterior": 960.0,
-   "ativo": true
+   "ativo": false
   },
   "ka-3578595641": {
    "id": "ka-3578595641",
@@ -1997,7 +1997,25 @@
    "ultima_vez": "2026-11-28",
    "preco_anterior": null,
    "ativo": false
+  },
+  "ka-3584778729": {
+   "id": "ka-3584778729",
+   "site": "Kleinanzeigen",
+   "titulo": "Wohnung 2 Zimmer",
+   "resumo": "Wohnung 60 qm, 2 Zi, im EG mit Balkon, Bad mit Badewanne, vor einem Jahr neu saniert , Fußböden alle moderner Vinylbelag, in Potsdam, Kirchsteigfeld ab sofort. zu vermieten.\\nKM 748,51 €\\nBK-VZ: 162,00 €\\nHK-VZ: 140,00 €\\nGesamtmiete: 1.050,51 €\\nMelde...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/wohnung-2-zimmer/3584778729-203-7965",
+   "preco": 1050.0,
+   "area": 60.0,
+   "quartos": 2.0,
+   "local": "14480 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1e72263c-8e64-4908-9d6a-ef2f4ffb414a?rule=$_59.AUTO",
+   "cozinha": "sem",
+   "wbs": false,
+   "primeira_vez": "2026-11-28",
+   "ultima_vez": "2026-11-28",
+   "preco_anterior": null,
+   "ativo": false
   }
  },
- "execucoes": 49
+ "execucoes": 50
 }
