@@ -14,7 +14,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-11-28",
+   "ultima_vez": "2026-11-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -32,7 +32,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-11-28",
+   "ultima_vez": "2026-11-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -50,7 +50,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-11-28",
+   "ultima_vez": "2026-11-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -147,9 +147,9 @@
   "ka-3561784879": {
    "id": "ka-3561784879",
    "site": "Kleinanzeigen",
-   "titulo": "Helle 2-Zimmer-Terrassenwohnung im ruhigen Hinterhaus",
-   "resumo": "Helle 2-Zimmer-Terrassenwohnung im ruhigen Hinterhaus\\n\\nObjektbeschreibung\\n\\nDiese schöne und helle 2-Zimmer-Wohnung mit ca. 47-49 m² Wohnfläche befindet sich im Erdgeschoss eines gepflegten Hinterhauses aus dem Baujahr 2017 in Potsdam.\\n\\nDas Besonde...",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/helle-2-zimmer-terrassenwohnung-im-ruhigen-hinterhaus/3561784879-203-7963",
+   "titulo": "Helle 2-Zimmer-Terrassenwohnung ab sofort im ruhigen Hinterhaus",
+   "resumo": "Helle 2-Zimmer-Terrassenwohnung im ruhigen Hinterhaus ab 1.12,2026\\n\\nObjektbeschreibung\\n\\nDiese schöne und helle 2-Zimmer-Wohnung mit ca. 47-49 m² Wohnfläche befindet sich im Erdgeschoss eines gepflegten Hinterhauses aus dem Baujahr 2017 in Potsdam....",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/helle-2-zimmer-terrassenwohnung-ab-sofort-im-ruhigen-hinterhaus/3561784879-203-7963",
    "preco": 900.0,
    "area": 49.0,
    "quartos": 2.0,
@@ -158,9 +158,9 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-11-10",
+   "ultima_vez": "2026-11-29",
    "preco_anterior": null,
-   "ativo": false
+   "ativo": true
   },
   "ka-3561748839": {
    "id": "ka-3561748839",
@@ -626,7 +626,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-09",
-   "ultima_vez": "2026-11-28",
+   "ultima_vez": "2026-11-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -842,7 +842,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-12",
-   "ultima_vez": "2026-11-28",
+   "ultima_vez": "2026-11-29",
    "preco_anterior": 1200.0,
    "ativo": true
   },
@@ -914,7 +914,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-11-13",
-   "ultima_vez": "2026-11-28",
+   "ultima_vez": "2026-11-29",
    "preco_anterior": null,
    "ativo": false
   },
@@ -1018,11 +1018,11 @@
    "area": 49.78,
    "quartos": 2.0,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/da/da87bc8f-40de-4e78-becf-433731862491?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d2/d2d79bf4-d5ce-4439-9536-436abbf39f59?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-14",
-   "ultima_vez": "2026-11-28",
+   "ultima_vez": "2026-11-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1072,11 +1072,11 @@
    "area": 75.69,
    "quartos": 3.0,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/68/68f8baf6-4184-4977-ac0e-b24f8679bba6?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c6/c60f2f35-96f3-42ce-91cc-90242b8cd27e?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-14",
-   "ultima_vez": "2026-11-28",
+   "ultima_vez": "2026-11-29",
    "preco_anterior": 1098.0,
    "ativo": true
   },
@@ -1108,11 +1108,11 @@
    "area": 100.63,
    "quartos": 3.5,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/71/7155562e-99c1-4be7-b34b-6380cdb19a2a?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/74/7439d2f7-b7a1-4ef0-b9fe-ec396875f4b4?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-14",
-   "ultima_vez": "2026-11-28",
+   "ultima_vez": "2026-11-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1580,7 +1580,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-20",
-   "ultima_vez": "2026-11-28",
+   "ultima_vez": "2026-11-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1828,11 +1828,11 @@
    "area": 75.78,
    "quartos": 2.0,
    "local": "14473 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ae/ae005463-89a1-4df7-8a93-3197ceedfbc9?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0a/0ac78aaa-8462-48c3-ac0d-585f4ea5f1c4?rule=$_59.AUTO",
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-11-24",
-   "ultima_vez": "2026-11-28",
+   "ultima_vez": "2026-11-29",
    "preco_anterior": null,
    "ativo": false
   },
@@ -1868,7 +1868,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-24",
-   "ultima_vez": "2026-11-28",
+   "ultima_vez": "2026-11-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1886,7 +1886,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-25",
-   "ultima_vez": "2026-11-28",
+   "ultima_vez": "2026-11-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1922,7 +1922,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-25",
-   "ultima_vez": "2026-11-28",
+   "ultima_vez": "2026-11-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1936,11 +1936,11 @@
    "area": 61.44,
    "quartos": 2.0,
    "local": "14480 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/59/59818c76-d0c0-4457-b2be-a756bf9632f5?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4a/4a6c26d8-f178-40d3-a9a1-d83f93e0a799?rule=$_59.AUTO",
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-11-25",
-   "ultima_vez": "2026-11-28",
+   "ultima_vez": "2026-11-29",
    "preco_anterior": null,
    "ativo": false
   },
@@ -1958,7 +1958,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-26",
-   "ultima_vez": "2026-11-28",
+   "ultima_vez": "2026-11-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1976,7 +1976,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-26",
-   "ultima_vez": "2026-11-28",
+   "ultima_vez": "2026-11-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2012,10 +2012,28 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-11-28",
-   "ultima_vez": "2026-11-28",
+   "ultima_vez": "2026-11-29",
    "preco_anterior": null,
    "ativo": false
+  },
+  "ka-3556631562": {
+   "id": "ka-3556631562",
+   "site": "Kleinanzeigen",
+   "titulo": "Moderne Etagenwohnung zur Miete mit Balkon in Potsdam Süd - Wentzel Dr.",
+   "resumo": "Diese gepflegte 3-Zimmer-Wohnung mit ca. 78 m² Wohnfläche vermittelt durch ihr Baujahr 2019 eine moderne, klare Anmutung und bietet ein stimmiges Zuhause, in dem Alltag und Rückzug angenehm zusammenfinden. Sie liegt im 1. Obergeschoss und empfängt...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/moderne-etagenwohnung-zur-miete-mit-balkon-in-potsdam-sued-wentzel-dr-/3556631562-203-7967",
+   "preco": 1040.0,
+   "area": 77.89,
+   "quartos": 3.0,
+   "local": "14478 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/30/305f5d10-9094-473b-8ef2-df4fc8d1cdab?rule=$_59.AUTO",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-11-29",
+   "ultima_vez": "2026-11-29",
+   "preco_anterior": null,
+   "ativo": true
   }
  },
- "execucoes": 50
+ "execucoes": 51
 }
