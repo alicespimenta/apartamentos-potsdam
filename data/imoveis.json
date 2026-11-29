@@ -1870,7 +1870,7 @@
    "primeira_vez": "2026-11-24",
    "ultima_vez": "2026-11-29",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3581819296": {
    "id": "ka-3581819296",
@@ -2035,5 +2035,5 @@
    "ativo": true
   }
  },
- "execucoes": 51
+ "execucoes": 52
 }
