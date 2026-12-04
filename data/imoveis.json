@@ -14,7 +14,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-03",
+   "ultima_vez": "2026-12-04",
    "preco_anterior": null,
    "ativo": true
   },
@@ -34,7 +34,7 @@
    "primeira_vez": "2026-11-05",
    "ultima_vez": "2026-12-03",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "wf-68bd64f4cf8b872898920790": {
    "id": "wf-68bd64f4cf8b872898920790",
@@ -50,7 +50,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-03",
+   "ultima_vez": "2026-12-04",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1580,7 +1580,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-20",
-   "ultima_vez": "2026-12-03",
+   "ultima_vez": "2026-12-04",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2251,5 +2251,5 @@
    "ativo": true
   }
  },
- "execucoes": 56
+ "execucoes": 57
 }
