@@ -2272,12 +2272,12 @@
    "id": "ka-3590161434",
    "site": "Kleinanzeigen",
    "titulo": "Zwischenmiete: Gemütliche, möblierte 1-Zimmer-Wohnung mit großem",
-   "resumo": "Adresse: Dennis-Gabor-Straße, 14469 Potsdam.\\n\\nDa wir ein Auslandssemester absolvieren, vermieten wir unsere liebevoll eingerichtete Wohnung in Potsdam-Bornstedt für fünf Monate zur Zwischenmiete.\\nDie Wohnung eignet sich ideal für eine Einzelperson...",
+   "resumo": "Adresse: Bornstedt 14469 Potsdam.\\n\\nDa wir ein Auslandssemester absolvieren, vermieten wir unsere liebevoll eingerichtete Wohnung in Potsdam-Bornstedt für fünf Monate zur Zwischenmiete.\\nDie Wohnung eignet sich ideal für eine Einzelperson, die ein g...",
    "url": "https://www.kleinanzeigen.de/s-anzeige/zwischenmiete-gemuetliche-moeblierte-1-zimmer-wohnung-mit-grossem/3590161434-203-7963",
    "preco": 700.0,
    "area": 50.0,
    "quartos": 1.0,
-   "local": "14469 Potsdam.\\n\\nDa wir ein Auslandssemester absolvieren, vermieten wir unsere liebevoll eingerichtete Wohnung in Potsdam-Bornstedt für fünf Monate zur Zwischenmiete.\\nDie Wohnung eignet sich ideal für eine Einzelperson...\",\"contentUrl\":\"https://img.kleinanzeigen.de/api/v1/prod-ads/images/fb/fb8d3d0f-5514-4d7f-bea7-3bd1fb0407e9?rule=$_59.AUTO\",\"representativeOfPage\":false,\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\"}",
+   "local": "14469 Potsdam.\\n\\nDa wir ein Auslandssemester absolvieren, vermieten wir unsere liebevoll eingerichtete Wohnung in Potsdam-Bornstedt für fünf Monate zur Zwischenmiete.\\nDie Wohnung eignet sich ideal für eine Einzelperson, die ein g...\",\"contentUrl\":\"https://img.kleinanzeigen.de/api/v1/prod-ads/images/fb/fb8d3d0f-5514-4d7f-bea7-3bd1fb0407e9?rule=$_59.AUTO\",\"representativeOfPage\":false,\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\"}",
    "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fb/fb8d3d0f-5514-4d7f-bea7-3bd1fb0407e9?rule=$_59.AUTO",
    "cozinha": "sem",
    "wbs": false,
@@ -2393,7 +2393,25 @@
    "ultima_vez": "2026-12-05",
    "preco_anterior": null,
    "ativo": false
+  },
+  "ka-3591083904": {
+   "id": "ka-3591083904",
+   "site": "Kleinanzeigen",
+   "titulo": "Schöne 2-Zimmer-Wohnung sucht Nachmieter",
+   "resumo": "Schöne 2-Zimmer-Erdgeschosswohnung mit eigenem Garten, Terrasse und separatem Eingang in Potsdam Kirchsteigfeld\\n\\nWir suchen nette Nachmieter für unsere schöne und gepflegte 2-Zimmer-Wohnung mit ca. 68 m² Wohnfläche und eigenem Garten in Potsdam.\\n\\n...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/schoene-2-zimmer-wohnung-sucht-nachmieter/3591083904-203-7965",
+   "preco": 1072.0,
+   "area": 68.0,
+   "quartos": 2.0,
+   "local": "14480 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/33/336cb514-96aa-4ecb-8b15-8a439c2a6ecb?rule=$_59.AUTO",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-12-05",
+   "ultima_vez": "2026-12-05",
+   "preco_anterior": null,
+   "ativo": true
   }
  },
- "execucoes": 59
+ "execucoes": 60
 }
