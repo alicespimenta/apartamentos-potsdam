@@ -2068,7 +2068,7 @@
    "primeira_vez": "2026-11-30",
    "ultima_vez": "2026-12-06",
    "preco_anterior": 1238.0,
-   "ativo": true
+   "ativo": false
   },
   "ka-3586616667": {
    "id": "ka-3586616667",
@@ -2140,7 +2140,7 @@
    "primeira_vez": "2026-12-01",
    "ultima_vez": "2026-12-06",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3588423044": {
    "id": "ka-3588423044",
@@ -2230,7 +2230,7 @@
    "primeira_vez": "2026-12-03",
    "ultima_vez": "2026-12-06",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3589349557": {
    "id": "ka-3589349557",
@@ -2465,7 +2465,25 @@
    "ultima_vez": "2026-12-06",
    "preco_anterior": null,
    "ativo": true
+  },
+  "ka-3591977987": {
+   "id": "ka-3591977987",
+   "site": "Kleinanzeigen",
+   "titulo": "2- Zimmer Altbauwohnung im Herzen von Potsdam",
+   "resumo": "Schöne 2-Zimmer Altbauwohnung (Jugenstil) mit EBK im Herzen von Potsdam abzugeben. 65qm für 1.030 € p.M. warm. Bei Interesse gern melden. Wohnung ist ab sofort verfügbar.",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-altbauwohnung-im-herzen-von-potsdam/3591977987-203-7962",
+   "preco": 1030.0,
+   "area": 65.0,
+   "quartos": 2.0,
+   "local": "14467 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/80/80741177-4232-48d4-838c-cca3592ffb63?rule=$_59.AUTO",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-12-06",
+   "ultima_vez": "2026-12-06",
+   "preco_anterior": null,
+   "ativo": true
   }
  },
- "execucoes": 61
+ "execucoes": 62
 }
