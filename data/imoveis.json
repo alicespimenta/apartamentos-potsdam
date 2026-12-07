@@ -14,7 +14,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": true
   },
@@ -50,7 +50,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": true
   },
@@ -446,7 +446,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-11-06",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": false
   },
@@ -626,7 +626,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-09",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": true
   },
@@ -914,7 +914,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-11-13",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": false
   },
@@ -1364,7 +1364,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-19",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1382,7 +1382,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-19",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1418,7 +1418,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-19",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1490,7 +1490,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-19",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1580,7 +1580,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-20",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1868,7 +1868,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-24",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1886,7 +1886,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-25",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2048,7 +2048,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-30",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2246,7 +2246,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-03",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2264,7 +2264,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-04",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": false
   },
@@ -2282,7 +2282,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-04",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": false
   },
@@ -2300,7 +2300,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-04",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": false
   },
@@ -2318,7 +2318,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-04",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": false
   },
@@ -2336,7 +2336,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-04",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": false
   },
@@ -2354,7 +2354,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-04",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": false
   },
@@ -2372,7 +2372,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-04",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2390,7 +2390,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-05",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": false
   },
@@ -2408,7 +2408,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-05",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2426,7 +2426,7 @@
    "cozinha": "citada",
    "wbs": false,
    "primeira_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2444,7 +2444,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2462,7 +2462,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2480,10 +2480,82 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-06",
-   "ultima_vez": "2026-12-06",
+   "ultima_vez": "2026-12-07",
+   "preco_anterior": null,
+   "ativo": true
+  },
+  "wf-66b7c490af15f38b5e49fc02": {
+   "id": "wf-66b7c490af15f38b5e49fc02",
+   "site": "Wunderflats",
+   "titulo": "Beautiful, cosy flat in Potsdam, close to Filmstudio Babelsberg",
+   "resumo": "Disponível desde 2026-08-01",
+   "url": "https://wunderflats.com/en/furnished-apartment/beautiful-cosy-flat-in-potsdam-close-to-filmstudio-babelsberg/66b7c490af15f38b5e49fc02",
+   "preco": 1245.0,
+   "area": 40,
+   "quartos": 2,
+   "local": "Wollestraße Potsdam",
+   "foto": "https://listingimages.wunderflats.com/BDHxfN7-2AgqTv9wJG28d-thumbnail.jpg",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07",
+   "preco_anterior": null,
+   "ativo": true
+  },
+  "ka-3592777129": {
+   "id": "ka-3592777129",
+   "site": "Kleinanzeigen",
+   "titulo": "2-Zimmer-Wohnung mit großem Balkon in Potsdam-Golm (NEU)",
+   "resumo": "Modern, komfortabel und direkt bezugsfertig: Diese hochwertige und mit einer modernen Einbauküche möblierte Wohnung bietet zeitgemäßes Wohnen in attraktiver Lage von Potsdam-Golm.\\n\\nDer durchdachte Grundriss verbindet einen großzügigen Wohn- und Es...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-mit-grossem-balkon-in-potsdam-golm-neu-/3592777129-203-7966",
+   "preco": 990.0,
+   "area": 55.0,
+   "quartos": 2.0,
+   "local": "14476 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/30/30b46bcb-3678-4867-9e5a-fd8ff4ce183f?rule=$_59.AUTO",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07",
+   "preco_anterior": null,
+   "ativo": true
+  },
+  "ka-3592699971": {
+   "id": "ka-3592699971",
+   "site": "Kleinanzeigen",
+   "titulo": "Maisonette mit Balkon & großem Dachstudio in Potsdam-Neu Fahrland",
+   "resumo": "Zu vermieten ist eine helle, gepflegte Maisonette-Wohnung mit ca. 84 m² auf zwei Ebenen in ruhiger, grüner Wohnlage im Potsdamer Ortsteil Neu Fahrland – mit viel Platz und besonderem Charakter.\\n\\nLAGE\\n- Potsdam OT Neu Fahrland, Am Wiesenrand\\n- Ruhi...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/maisonette-mit-balkon-grossem-dachstudio-in-potsdam-neu-fahrland/3592699971-203-7966",
+   "preco": 900.0,
+   "area": 84.0,
+   "quartos": 3.0,
+   "local": "14476 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c9/c9deac5a-1be7-4633-a786-309a846d5e3c?rule=$_59.AUTO",
+   "cozinha": "sem",
+   "wbs": false,
+   "primeira_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07",
+   "preco_anterior": null,
+   "ativo": false
+  },
+  "ka-3592659786": {
+   "id": "ka-3592659786",
+   "site": "Kleinanzeigen",
+   "titulo": "*ZWISCHENMIETE* an S-Babelsberg - Nahe an Berlin",
+   "resumo": "Bitte ERST lesen, dann schreiben :)\\n\\nIch vermiete meine 2-ZImmerwohnung an der S-Babelsberg unter.\\nDa ich aus meinem alten Mietvertrag in einer WG nicht früher rauskomme, muss ich meine neue Wohnung in Potsdam untervermieten bevor ich selbst im Mä...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/-zwischenmiete-an-s-babelsberg-nahe-an-berlin/3592659786-203-21284",
+   "preco": 730.0,
+   "area": 45.0,
+   "quartos": 2.0,
+   "local": "14482 Babelsberg Süd",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/aa/aac020f3-9cf8-4a17-8a65-483efda0cbaa?rule=$_59.AUTO",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-12-07",
+   "ultima_vez": "2026-12-07",
    "preco_anterior": null,
    "ativo": true
   }
  },
- "execucoes": 62
+ "execucoes": 63
 }
