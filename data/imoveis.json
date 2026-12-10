@@ -14,7 +14,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-09",
+   "ultima_vez": "2026-12-10",
    "preco_anterior": null,
    "ativo": true
   },
@@ -50,7 +50,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-09",
+   "ultima_vez": "2026-12-10",
    "preco_anterior": null,
    "ativo": true
   },
@@ -914,7 +914,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-11-13",
-   "ultima_vez": "2026-12-09",
+   "ultima_vez": "2026-12-10",
    "preco_anterior": null,
    "ativo": false
   },
@@ -1580,7 +1580,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-20",
-   "ultima_vez": "2026-12-09",
+   "ultima_vez": "2026-12-10",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1868,7 +1868,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-24",
-   "ultima_vez": "2026-12-09",
+   "ultima_vez": "2026-12-10",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1886,7 +1886,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-25",
-   "ultima_vez": "2026-12-09",
+   "ultima_vez": "2026-12-10",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2048,7 +2048,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-30",
-   "ultima_vez": "2026-12-09",
+   "ultima_vez": "2026-12-10",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2386,11 +2386,11 @@
    "area": 52.6,
    "quartos": 2.0,
    "local": "14478 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/51/5104f260-d09d-4c4d-8e92-8596cf2e86d4?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5f/5f4ac847-f7e9-4019-b39e-c5d22315552e?rule=$_59.AUTO",
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-05",
-   "ultima_vez": "2026-12-09",
+   "ultima_vez": "2026-12-10",
    "preco_anterior": null,
    "ativo": false
   },
@@ -2410,7 +2410,7 @@
    "primeira_vez": "2026-12-05",
    "ultima_vez": "2026-12-09",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3591833224": {
    "id": "ka-3591833224",
@@ -2426,7 +2426,7 @@
    "cozinha": "citada",
    "wbs": false,
    "primeira_vez": "2026-12-06",
-   "ultima_vez": "2026-12-09",
+   "ultima_vez": "2026-12-10",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2444,7 +2444,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-06",
-   "ultima_vez": "2026-12-09",
+   "ultima_vez": "2026-12-10",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2464,7 +2464,7 @@
    "primeira_vez": "2026-12-06",
    "ultima_vez": "2026-12-09",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3591977987": {
    "id": "ka-3591977987",
@@ -2498,7 +2498,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-07",
-   "ultima_vez": "2026-12-09",
+   "ultima_vez": "2026-12-10",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2516,7 +2516,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-07",
-   "ultima_vez": "2026-12-09",
+   "ultima_vez": "2026-12-10",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2534,7 +2534,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-07",
-   "ultima_vez": "2026-12-09",
+   "ultima_vez": "2026-12-10",
    "preco_anterior": null,
    "ativo": false
   },
@@ -2588,7 +2588,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-09",
-   "ultima_vez": "2026-12-09",
+   "ultima_vez": "2026-12-10",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2606,10 +2606,64 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-09",
-   "ultima_vez": "2026-12-09",
+   "ultima_vez": "2026-12-10",
+   "preco_anterior": null,
+   "ativo": false
+  },
+  "ka-3595666223": {
+   "id": "ka-3595666223",
+   "site": "Kleinanzeigen",
+   "titulo": "Gemütliche 1,5-Zimmer Wohnung in Potsdam-Babelsberg",
+   "resumo": "Suche Nachmieter/in für meine gemütliche 1,5-Zimmer Wohnung in Babelsberg (Alt Nowawes, direkt am Weberpark) bestenfalls zum 16.01.2027 oder spätestens 01.02.2027.\\n\\nDie Miete beträgt insgesamt 643,00 Euro warm (inkl. Heizkosten). In der Regel müss...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/gemuetliche-1-5-zimmer-wohnung-in-potsdam-babelsberg/3595666223-203-7964",
+   "preco": 643.0,
+   "area": 48.0,
+   "quartos": 1.5,
+   "local": "14482 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f1/f17645fb-3b4b-4a7b-a089-4135d64395fb?rule=$_59.AUTO",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-12-10",
+   "ultima_vez": "2026-12-10",
+   "preco_anterior": null,
+   "ativo": true
+  },
+  "ka-3595386236": {
+   "id": "ka-3595386236",
+   "site": "Kleinanzeigen",
+   "titulo": "Attraktive 2 Raum Wohnung in Potsdam OT Grube zu vermieten!",
+   "resumo": "Attraktive 2 Raum Wohnung in Potsdam OT Grube zu vermieten!\\n\\nWir freuen uns, Ihnen eine charmante 2 Raum Wohnung in der begehrten Lage Potsdam OT Grube anzubieten. Diese lichtdurchflutete Erdgeschosswohnung befindet sich in einem gepflegten Mehrfa...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/attraktive-2-raum-wohnung-in-potsdam-ot-grube-zu-vermieten-/3595386236-203-7963",
+   "preco": 550.0,
+   "area": 50.0,
+   "quartos": 2.0,
+   "local": "14469 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2d/2d3e761a-fb77-46f8-afa5-80e6dd80cc54?rule=$_59.AUTO",
+   "cozinha": "sem",
+   "wbs": false,
+   "primeira_vez": "2026-12-10",
+   "ultima_vez": "2026-12-10",
+   "preco_anterior": null,
+   "ativo": false
+  },
+  "ka-3595195713": {
+   "id": "ka-3595195713",
+   "site": "Kleinanzeigen",
+   "titulo": "Hier wartet eine geräumige 1-Zimmer-Wohnun in Babelsberg auf Dich!",
+   "resumo": "Das 3-stöckige Wohnhaus wurde 1919 erbaut - In der 1. Etage liegt Ihre neue Wohnung.\\nLebendige Nachbarschaften und Service vor Ort: Um die optimale Pflege der Anlage kümmert sich unser Hausmeisterservice.\\nSichern Sie sich Ihren privaten Parkplatz!...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hier-wartet-eine-geraeumige-1-zimmer-wohnun-in-babelsberg-auf-dich-/3595195713-203-21284",
+   "preco": 735.0,
+   "area": 45.93,
+   "quartos": 1.0,
+   "local": "14482 Babelsberg Süd",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8d/8d374a99-22a4-4fda-87c8-68d23e272cbb?rule=$_59.AUTO",
+   "cozinha": "sem",
+   "wbs": false,
+   "primeira_vez": "2026-12-10",
+   "ultima_vez": "2026-12-10",
    "preco_anterior": null,
    "ativo": false
   }
  },
- "execucoes": 66
+ "execucoes": 67
 }
