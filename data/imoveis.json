@@ -14,7 +14,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-11",
+   "ultima_vez": "2026-12-12",
    "preco_anterior": null,
    "ativo": true
   },
@@ -50,7 +50,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-11",
+   "ultima_vez": "2026-12-12",
    "preco_anterior": null,
    "ativo": true
   },
@@ -914,7 +914,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-11-13",
-   "ultima_vez": "2026-12-10",
+   "ultima_vez": "2026-12-12",
    "preco_anterior": null,
    "ativo": false
   },
@@ -1108,13 +1108,13 @@
    "area": 100.63,
    "quartos": 3.5,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/29/297019ff-c932-4b9b-942c-0e3fe39e0b59?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c6/c6fd099d-d512-42f1-9b95-251341cbba8b?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-14",
-   "ultima_vez": "2026-12-02",
+   "ultima_vez": "2026-12-12",
    "preco_anterior": null,
-   "ativo": false
+   "ativo": true
   },
   "ka-3557024373": {
    "id": "ka-3557024373",
@@ -1580,7 +1580,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-20",
-   "ultima_vez": "2026-12-11",
+   "ultima_vez": "2026-12-12",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1868,7 +1868,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-24",
-   "ultima_vez": "2026-12-10",
+   "ultima_vez": "2026-12-12",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1886,7 +1886,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-25",
-   "ultima_vez": "2026-12-10",
+   "ultima_vez": "2026-12-12",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2048,7 +2048,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-30",
-   "ultima_vez": "2026-12-10",
+   "ultima_vez": "2026-12-12",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2428,7 +2428,7 @@
    "primeira_vez": "2026-12-06",
    "ultima_vez": "2026-12-10",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3591711957": {
    "id": "ka-3591711957",
@@ -2446,7 +2446,7 @@
    "primeira_vez": "2026-12-06",
    "ultima_vez": "2026-12-10",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3591552972": {
    "id": "ka-3591552972",
@@ -2498,7 +2498,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-07",
-   "ultima_vez": "2026-12-11",
+   "ultima_vez": "2026-12-12",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2518,7 +2518,7 @@
    "primeira_vez": "2026-12-07",
    "ultima_vez": "2026-12-10",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3592699971": {
    "id": "ka-3592699971",
@@ -2588,7 +2588,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-09",
-   "ultima_vez": "2026-12-10",
+   "ultima_vez": "2026-12-12",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2606,7 +2606,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-09",
-   "ultima_vez": "2026-12-10",
+   "ultima_vez": "2026-12-12",
    "preco_anterior": null,
    "ativo": false
   },
@@ -2626,7 +2626,7 @@
    "primeira_vez": "2026-12-10",
    "ultima_vez": "2026-12-10",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3595386236": {
    "id": "ka-3595386236",
@@ -2642,7 +2642,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-10",
-   "ultima_vez": "2026-12-10",
+   "ultima_vez": "2026-12-12",
    "preco_anterior": null,
    "ativo": false
   },
@@ -2656,14 +2656,68 @@
    "area": 45.93,
    "quartos": 1.0,
    "local": "14482 Babelsberg Süd",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8d/8d374a99-22a4-4fda-87c8-68d23e272cbb?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3d/3d61c1db-784f-4782-92e0-580fc6a15e73?rule=$_59.AUTO",
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-10",
-   "ultima_vez": "2026-12-10",
+   "ultima_vez": "2026-12-12",
+   "preco_anterior": null,
+   "ativo": false
+  },
+  "wf-6a6877f2ac56c6273747d6c8": {
+   "id": "wf-6a6877f2ac56c6273747d6c8",
+   "site": "Wunderflats",
+   "titulo": "Apartment with the charm of a historic old building and modern amenities, steps from Sanssouci park",
+   "resumo": "Disponível desde 2026-09-12",
+   "url": "https://wunderflats.com/en/furnished-apartment/apartment-with-the-charm-of-a-historic-old-building-and-modern-amenities-steps-from-sanssouci-park/6a6877f2ac56c6273747d6c8",
+   "preco": 1490.0,
+   "area": 60,
+   "quartos": 2,
+   "local": "Kirschallee Potsdam",
+   "foto": "https://listingimages.wunderflats.com/2sb80BLr4jXpdwaIzJHOt-thumbnail.jpg",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-12-12",
+   "ultima_vez": "2026-12-12",
+   "preco_anterior": null,
+   "ativo": true
+  },
+  "ka-3596671744": {
+   "id": "ka-3596671744",
+   "site": "Kleinanzeigen",
+   "titulo": "2-Zimmer Dachgeschosswohnung am Brauhausberg",
+   "resumo": "wunderschöne Dachgeschosswohnung zur Nachmiete ab 15. Februar 2027\\nruhige Lage direkt am Wald, Hauptbahnhofsnähe, Zentralheizung, Dielenboden, große Süd-Dachterrasse, mehrere Abstellräume und großer Keller",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-dachgeschosswohnung-am-brauhausberg/3596671744-203-7969",
+   "preco": 748.0,
+   "area": 66.5,
+   "quartos": 2.0,
+   "local": "14473 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b0/b0797e38-4408-4f64-b893-c61805a124ec?rule=$_59.AUTO",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-12-12",
+   "ultima_vez": "2026-12-12",
+   "preco_anterior": null,
+   "ativo": true
+  },
+  "ka-3596573695": {
+   "id": "ka-3596573695",
+   "site": "Kleinanzeigen",
+   "titulo": "Wohnung zur Untermiete - unbefristet",
+   "resumo": "Ich biete meine 2- Raum Wohnung zur Untermiete unbefristet an.\\nVollmöbiliert\\nBei Fragen gerne telefonieren",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/wohnung-zur-untermiete-unbefristet/3596573695-203-7965",
+   "preco": 700.0,
+   "area": 53.0,
+   "quartos": 2.0,
+   "local": "14480 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3b/3bd49731-c046-47d4-81d7-1874e4b29c75?rule=$_59.AUTO",
+   "cozinha": "sem",
+   "wbs": false,
+   "primeira_vez": "2026-12-12",
+   "ultima_vez": "2026-12-12",
    "preco_anterior": null,
    "ativo": false
   }
  },
- "execucoes": 68
+ "execucoes": 69
 }
