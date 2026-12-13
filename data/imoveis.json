@@ -14,7 +14,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-12",
+   "ultima_vez": "2026-12-13",
    "preco_anterior": null,
    "ativo": true
   },
@@ -50,7 +50,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-12",
+   "ultima_vez": "2026-12-13",
    "preco_anterior": null,
    "ativo": true
   },
@@ -914,7 +914,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-11-13",
-   "ultima_vez": "2026-12-12",
+   "ultima_vez": "2026-12-13",
    "preco_anterior": null,
    "ativo": false
   },
@@ -1018,13 +1018,13 @@
    "area": 49.78,
    "quartos": 2.0,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/81/81df66b2-f3c4-4e60-aa20-1648b1398587?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/97/97c3b73b-2feb-4106-b13b-bb42b89e2c1d?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-14",
-   "ultima_vez": "2026-12-02",
+   "ultima_vez": "2026-12-13",
    "preco_anterior": null,
-   "ativo": false
+   "ativo": true
   },
   "ka-3557024366": {
    "id": "ka-3557024366",
@@ -1108,11 +1108,11 @@
    "area": 100.63,
    "quartos": 3.5,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c6/c6fd099d-d512-42f1-9b95-251341cbba8b?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e2/e2f8d8c7-c521-48dd-97a9-4250aaedb054?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-14",
-   "ultima_vez": "2026-12-12",
+   "ultima_vez": "2026-12-13",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1580,7 +1580,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-20",
-   "ultima_vez": "2026-12-12",
+   "ultima_vez": "2026-12-13",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1868,7 +1868,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-24",
-   "ultima_vez": "2026-12-12",
+   "ultima_vez": "2026-12-13",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1886,7 +1886,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-25",
-   "ultima_vez": "2026-12-12",
+   "ultima_vez": "2026-12-13",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2048,7 +2048,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-30",
-   "ultima_vez": "2026-12-12",
+   "ultima_vez": "2026-12-13",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2498,7 +2498,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-07",
-   "ultima_vez": "2026-12-12",
+   "ultima_vez": "2026-12-13",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2590,7 +2590,7 @@
    "primeira_vez": "2026-12-09",
    "ultima_vez": "2026-12-12",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3593703088": {
    "id": "ka-3593703088",
@@ -2642,7 +2642,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-10",
-   "ultima_vez": "2026-12-12",
+   "ultima_vez": "2026-12-13",
    "preco_anterior": null,
    "ativo": false
   },
@@ -2660,7 +2660,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-10",
-   "ultima_vez": "2026-12-12",
+   "ultima_vez": "2026-12-13",
    "preco_anterior": null,
    "ativo": false
   },
@@ -2678,7 +2678,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-12",
-   "ultima_vez": "2026-12-12",
+   "ultima_vez": "2026-12-13",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2698,7 +2698,7 @@
    "primeira_vez": "2026-12-12",
    "ultima_vez": "2026-12-12",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3596573695": {
    "id": "ka-3596573695",
@@ -2714,10 +2714,28 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-12",
-   "ultima_vez": "2026-12-12",
+   "ultima_vez": "2026-12-13",
    "preco_anterior": null,
    "ativo": false
+  },
+  "ka-3598029910": {
+   "id": "ka-3598029910",
+   "site": "Kleinanzeigen",
+   "titulo": "Exklusive 2-Zimmer-Wohnung mit großzügigem Wintergarten",
+   "resumo": "Diese attraktive 2-Zimmer-Wohnung überzeugt durch ihren hervorragenden Zustand, eine geschmackvolle Raumaufteilung und ein besonderes Wohnambiente.\\nAuf ca. 66 m² erwartet Sie ein großzügiger Wohnbereich mit integrierter Küche, der eine einladende ...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/exklusive-2-zimmer-wohnung-mit-grosszuegigem-wintergarten/3598029910-203-7963",
+   "preco": 1100.0,
+   "area": 66.0,
+   "quartos": 2.0,
+   "local": "14469 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/65/65c0c2d3-b4ec-4277-a337-388f579a1098?rule=$_59.AUTO",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-12-13",
+   "ultima_vez": "2026-12-13",
+   "preco_anterior": null,
+   "ativo": true
   }
  },
- "execucoes": 69
+ "execucoes": 70
 }
