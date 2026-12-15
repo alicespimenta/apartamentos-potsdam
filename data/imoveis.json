@@ -14,7 +14,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-14",
+   "ultima_vez": "2026-12-16",
    "preco_anterior": null,
    "ativo": true
   },
@@ -50,7 +50,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-14",
+   "ultima_vez": "2026-12-16",
    "preco_anterior": null,
    "ativo": true
   },
@@ -914,7 +914,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-11-13",
-   "ultima_vez": "2026-12-14",
+   "ultima_vez": "2026-12-16",
    "preco_anterior": null,
    "ativo": false
   },
@@ -1024,7 +1024,7 @@
    "primeira_vez": "2026-11-14",
    "ultima_vez": "2026-12-14",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3557024366": {
    "id": "ka-3557024366",
@@ -1114,7 +1114,7 @@
    "primeira_vez": "2026-11-14",
    "ultima_vez": "2026-12-14",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3557024373": {
    "id": "ka-3557024373",
@@ -1184,9 +1184,9 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-15",
-   "ultima_vez": "2026-11-20",
+   "ultima_vez": "2026-12-16",
    "preco_anterior": null,
-   "ativo": false
+   "ativo": true
   },
   "ka-3573471752": {
    "id": "ka-3573471752",
@@ -1234,11 +1234,11 @@
    "area": 66.78,
    "quartos": 2.5,
    "local": "14471 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a7/a76db3b4-5545-4d9a-bca5-aac8660ad865?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c6/c60488d5-d009-442b-bc24-3e48c50bc06c?rule=$_59.AUTO",
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-11-17",
-   "ultima_vez": "2026-12-14",
+   "ultima_vez": "2026-12-16",
    "preco_anterior": null,
    "ativo": false
   },
@@ -1580,7 +1580,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-20",
-   "ultima_vez": "2026-12-14",
+   "ultima_vez": "2026-12-16",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1868,7 +1868,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-24",
-   "ultima_vez": "2026-12-14",
+   "ultima_vez": "2026-12-16",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1886,7 +1886,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-25",
-   "ultima_vez": "2026-12-14",
+   "ultima_vez": "2026-12-16",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2048,7 +2048,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-30",
-   "ultima_vez": "2026-12-14",
+   "ultima_vez": "2026-12-16",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2080,11 +2080,11 @@
    "area": 60.1,
    "quartos": 2.0,
    "local": "14480 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9b/9bacc183-bf0d-42b8-ae46-d5ef582deac4?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b3/b341cbae-dbb7-4543-a7bc-420c887e5c18?rule=$_59.AUTO",
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-11-30",
-   "ultima_vez": "2026-12-04",
+   "ultima_vez": "2026-12-16",
    "preco_anterior": null,
    "ativo": false
   },
@@ -2498,7 +2498,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-07",
-   "ultima_vez": "2026-12-14",
+   "ultima_vez": "2026-12-16",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2660,7 +2660,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-10",
-   "ultima_vez": "2026-12-14",
+   "ultima_vez": "2026-12-16",
    "preco_anterior": null,
    "ativo": false
   },
@@ -2678,7 +2678,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-12",
-   "ultima_vez": "2026-12-14",
+   "ultima_vez": "2026-12-16",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2732,7 +2732,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-13",
-   "ultima_vez": "2026-12-14",
+   "ultima_vez": "2026-12-16",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2750,7 +2750,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-14",
-   "ultima_vez": "2026-12-14",
+   "ultima_vez": "2026-12-16",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2768,7 +2768,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-14",
-   "ultima_vez": "2026-12-14",
+   "ultima_vez": "2026-12-16",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2786,7 +2786,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-14",
-   "ultima_vez": "2026-12-14",
+   "ultima_vez": "2026-12-16",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2804,10 +2804,46 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-14",
-   "ultima_vez": "2026-12-14",
+   "ultima_vez": "2026-12-16",
    "preco_anterior": null,
    "ativo": false
+  },
+  "ka-3600256276": {
+   "id": "ka-3600256276",
+   "site": "Kleinanzeigen",
+   "titulo": "Dreiraumwohnung",
+   "resumo": "viertes OG ohne Fahrstuhl, hell und ruhig, Typischer sanierter Plattenbau mit L-Küche und einem innenliegenden Bad",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/dreiraumwohnung/3600256276-203-7965",
+   "preco": 1050.0,
+   "area": 65.0,
+   "quartos": 2.5,
+   "local": "14480 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9e/9e26441f-71e6-41bb-a12c-d5ecb01875c5?rule=$_59.AUTO",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "preco_anterior": null,
+   "ativo": true
+  },
+  "ka-3599601685": {
+   "id": "ka-3599601685",
+   "site": "Kleinanzeigen",
+   "titulo": "Wohnen am Park Sanssouci",
+   "resumo": "Das Gebäude mit der Wohnung liegt direkt am Park Sanssouci und ist sehr ruhig gelegen. Der Ausblick aus der Dachgeschosswohnung ist wundervoll.\\nVoraussichtlich bereits zum 01.01.2027 kann die Wohnung bezogen werden.\\nZur Wohnung gehört ein PKW-Stel...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/wohnen-am-park-sanssouci/3599601685-203-7963",
+   "preco": 1010.0,
+   "area": 85.5,
+   "quartos": 3.0,
+   "local": "14469 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/68/68d8559b-4b8b-43ae-ad72-553b07f27028?rule=$_59.AUTO",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-12-16",
+   "ultima_vez": "2026-12-16",
+   "preco_anterior": null,
+   "ativo": true
   }
  },
- "execucoes": 71
+ "execucoes": 72
 }
