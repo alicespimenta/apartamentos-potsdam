@@ -1014,17 +1014,17 @@
    "titulo": "Ankommen, wohlfühlen, Zukunft erleben – Zuhause in Krampnitz",
    "resumo": "Die ersten bezugsfertigen Wohnungen befinden sich in denkmalgeschützen Bestandgebäuden. Die Wohnungen überzeugen mit durchdachten Grundrissen, großzügigen Raumhöhen und einer modernen, hochwertigen Ausstattung. Große Fensterflächen schaffen helle,...",
    "url": "https://www.kleinanzeigen.de/s-anzeige/ankommen-wohlfuehlen-zukunft-erleben-zuhause-in-krampnitz/3557024392-203-7966",
-   "preco": 747.0,
+   "preco": 859.0,
    "area": 49.78,
    "quartos": 2.0,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/eb/eb324a6e-9ad1-4d87-95ee-05f6b68c5ed9?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a3/a34b5fda-b922-48b7-9dea-271ead18d7e4?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-14",
-   "ultima_vez": "2026-12-14",
-   "preco_anterior": null,
-   "ativo": false
+   "ultima_vez": "2026-12-16",
+   "preco_anterior": 747.0,
+   "ativo": true
   },
   "ka-3557024366": {
    "id": "ka-3557024366",
@@ -2080,7 +2080,7 @@
    "area": 60.1,
    "quartos": 2.0,
    "local": "14480 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b3/b341cbae-dbb7-4543-a7bc-420c887e5c18?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/38/388e9100-387d-4edd-b8a9-f0bcbfa64696?rule=$_59.AUTO",
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-11-30",
@@ -2752,7 +2752,7 @@
    "primeira_vez": "2026-12-14",
    "ultima_vez": "2026-12-16",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3599148126": {
    "id": "ka-3599148126",
@@ -2842,8 +2842,8 @@
    "primeira_vez": "2026-12-16",
    "ultima_vez": "2026-12-16",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   }
  },
- "execucoes": 72
+ "execucoes": 73
 }
