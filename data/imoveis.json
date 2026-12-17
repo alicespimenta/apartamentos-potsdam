@@ -1360,13 +1360,13 @@
    "area": 51.91,
    "quartos": 2.0,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f3/f37e6f30-b3bd-494f-9960-3644193c8359?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/80/80cc055f-01ba-44fd-a2fa-170705d44ae9?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-19",
-   "ultima_vez": "2026-12-09",
+   "ultima_vez": "2026-12-17",
    "preco_anterior": null,
-   "ativo": false
+   "ativo": true
   },
   "ka-3575940528": {
    "id": "ka-3575940528",
@@ -1378,13 +1378,13 @@
    "area": 91.53,
    "quartos": 3.0,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ecebe17c-a0dd-4781-aed5-b00217195c20?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c4/c49245ea-5653-49d8-8f6f-119a3a751b70?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-19",
-   "ultima_vez": "2026-12-08",
+   "ultima_vez": "2026-12-17",
    "preco_anterior": null,
-   "ativo": false
+   "ativo": true
   },
   "ka-3575940526": {
    "id": "ka-3575940526",
@@ -1486,13 +1486,13 @@
    "area": 109.38,
    "quartos": 4.0,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/aa/aa2fa36c-6eb0-4040-af2d-1447f9b9023f?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/04/046b21b2-4732-4964-890a-6d9da7a2baf1?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-19",
-   "ultima_vez": "2026-12-09",
+   "ultima_vez": "2026-12-17",
    "preco_anterior": null,
-   "ativo": false
+   "ativo": true
   },
   "ka-3576269145": {
    "id": "ka-3576269145",
@@ -2734,7 +2734,7 @@
    "primeira_vez": "2026-12-13",
    "ultima_vez": "2026-12-17",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3599586354": {
    "id": "ka-3599586354",
@@ -2843,7 +2843,43 @@
    "ultima_vez": "2026-12-16",
    "preco_anterior": null,
    "ativo": false
+  },
+  "ka-3601826248": {
+   "id": "ka-3601826248",
+   "site": "Kleinanzeigen",
+   "titulo": "Potsdam Speicherstadt:ab ca. 1.2.2027 2-Zimmer-Wohnung befristet",
+   "resumo": "Ich vermiete ab Februar 2027 aufgrund eines Auslandsaufenthalts unsere 2-Zimmer-Wohnung mit Westbalkon. Baujahr 2013, Energieeffizient und verkehrsgünstig gelegen.\\n\\nWeitere Vertragsverlängerung bis September 2028 nicht ausgeschlossen. Die Wohnung ...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/potsdam-speicherstadt-ab-ca-1-2-2027-2-zimmer-wohnung-befristet/3601826248-203-7969",
+   "preco": 560.0,
+   "area": 51.0,
+   "quartos": 2.0,
+   "local": "14473 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/eb/ebf70de3-5c01-49f2-8223-00da5320763a?rule=$_59.AUTO",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-12-17",
+   "ultima_vez": "2026-12-17",
+   "preco_anterior": null,
+   "ativo": true
+  },
+  "ka-3601623103": {
+   "id": "ka-3601623103",
+   "site": "Kleinanzeigen",
+   "titulo": "Wohnung vermieten",
+   "resumo": "Gemütliche 2-Zimmer-Wohnung in schöner Lage zu vermieten\\nAb 1.februar steht eine schöne 2-Zimmer-Wohnung mit ca. 43m² zur Verfügung.\\nDie Wohnung bietet einen Balkon, einen Aufzug und eine angenehme Wohnatmosphäre.\\nDank der Bahnhofsnähe ist die Lag...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/wohnung-vermieten/3601623103-203-7969",
+   "preco": 950.0,
+   "area": 43.0,
+   "quartos": 2.0,
+   "local": "14473 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7b/7b300a0d-141b-4c61-91cb-eaba57783fca?rule=$_59.AUTO",
+   "cozinha": "sem",
+   "wbs": false,
+   "primeira_vez": "2026-12-17",
+   "ultima_vez": "2026-12-17",
+   "preco_anterior": null,
+   "ativo": false
   }
  },
- "execucoes": 75
+ "execucoes": 76
 }
