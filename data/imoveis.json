@@ -2734,7 +2734,7 @@
    "primeira_vez": "2026-12-13",
    "ultima_vez": "2026-12-19",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3599586354": {
    "id": "ka-3599586354",
@@ -2824,7 +2824,7 @@
    "primeira_vez": "2026-12-16",
    "ultima_vez": "2026-12-19",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3599601685": {
    "id": "ka-3599601685",
@@ -2896,7 +2896,7 @@
    "primeira_vez": "2026-12-18",
    "ultima_vez": "2026-12-19",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3602080715": {
    "id": "ka-3602080715",
@@ -2973,9 +2973,9 @@
   "ka-3599921657": {
    "id": "ka-3599921657",
    "site": "Kleinanzeigen",
-   "titulo": "Untermiete 2-Zimmer-Wohnung vom 01.02 - 21.03.2027",
+   "titulo": "Untermiete 2-Zimmer-Wohnung im Zeitraum vom 01.02 - 21.03.2027",
    "resumo": "Helle 2-Zimmer-Wohnung mit Balkon in Potsdam-Golm zur Zwischenmiete\\n\\nIch vermiete meine helle, gemütlich eingerichtete 2-Zimmer-Wohnung in Potsdam-Golm vom 1. Februar bis zum 21. März 2027. Der Bahnhof Golm und ein REWE sind zu Fuß erreichbar. Ggf...",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/untermiete-2-zimmer-wohnung-vom-01-02-21-03-2027/3599921657-203-7966",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/untermiete-2-zimmer-wohnung-im-zeitraum-vom-01-02-21-03-2027/3599921657-203-7966",
    "preco": 950.0,
    "area": 57.0,
    "quartos": 2.0,
@@ -2987,7 +2987,25 @@
    "ultima_vez": "2026-12-19",
    "preco_anterior": null,
    "ativo": true
+  },
+  "ka-3603549777": {
+   "id": "ka-3603549777",
+   "site": "Kleinanzeigen",
+   "titulo": "Sanierte und möblierte 2-Zimmer Wohnung nahe Potsdam und Berlin",
+   "resumo": "Möbliertes 2-Zimmer-Apartment mit Balkon und Stellplatz in Potsdam-Groß Glienicke (Ribbeckweg, 14476 Potsdam)\\n\\nWohnfläche: ca. 50 m²\\nZimmer: 2\\nBezugsfrei ab: 01.01.2027\\n\\nPauschale Warmmiete: 1.190 Euro / Monat\\n\\n⸻\\n\\nObjektbeschreibung:\\nDieses sanier...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/sanierte-und-moeblierte-2-zimmer-wohnung-nahe-potsdam-und-berlin/3603549777-203-7966",
+   "preco": 1190.0,
+   "area": 50.0,
+   "quartos": 2.0,
+   "local": "14476 Potsdam)\\n\\nWohnfläche: ca. 50 m²\\nZimmer: 2\\nBezugsfrei ab: 01.01.2027\\n\\nPauschale Warmmiete: 1.190 Euro / Monat\\n\\n⸻\\n\\nObjektbeschreibung:\\nDieses sanier...\",\"contentUrl\":\"https://img.kleinanzeigen.de/api/v1/prod-ads/images/51/519568d1-fa7e-4ed0-8b0e-ff41eed28295?rule=$_59.AUTO\",\"representativeOfPage\":false,\"@context\":\"https://schema.org\",\"@type\":\"ImageObject\"}",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/51/519568d1-fa7e-4ed0-8b0e-ff41eed28295?rule=$_59.AUTO",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-12-19",
+   "ultima_vez": "2026-12-19",
+   "preco_anterior": null,
+   "ativo": true
   }
  },
- "execucoes": 79
+ "execucoes": 80
 }
