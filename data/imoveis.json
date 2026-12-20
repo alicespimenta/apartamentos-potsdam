@@ -3005,7 +3005,25 @@
    "ultima_vez": "2026-12-20",
    "preco_anterior": null,
    "ativo": true
+  },
+  "ka-3604455164": {
+   "id": "ka-3604455164",
+   "site": "Kleinanzeigen",
+   "titulo": "Möblierte Wohnung / Furnished Apartement",
+   "resumo": "Hier wird eine helle 3-Raum-Wohnung in Potsdam-Bornstedt angeboten, die seit vielen Jahren von internationalen Mitarbeitern der wissenschaftlichen Institute in Potsdam bewohnt wird. In der Warmmiete der Wohnung sind neben den üblichen Nebenkosten ...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/moeblierte-wohnung-furnished-apartement/3604455164-203-7963",
+   "preco": 1350.0,
+   "area": 66.0,
+   "quartos": 3.0,
+   "local": "14469 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/55/55aa8868-7dc2-46d1-b1af-aa88bf4d073f?rule=$_59.AUTO",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-12-20",
+   "ultima_vez": "2026-12-20",
+   "preco_anterior": null,
+   "ativo": true
   }
  },
- "execucoes": 81
+ "execucoes": 82
 }
