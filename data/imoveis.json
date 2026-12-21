@@ -2776,9 +2776,9 @@
    "id": "ka-3599069443",
    "site": "Kleinanzeigen",
    "titulo": "2- Zimmer Wohnung zur Untermiete in Potsdam",
-   "resumo": "Ich möchte meine kleine feine und gepflegte 2 Zimmer Wohnung für ca. 6 Monate untervermieten. Eine Abweichung von diesem Zeitraum ist nach Absprache auch möglich.\\nDie Wohnung ist möbliert und bestehendes Internet sowie Strom kann ebenfalls genutzt...",
+   "resumo": "Ich möchte meine kleine feine und gepflegte 2 Zimmer Wohnung für ca. 6 Monate - 1 Jahr untervermieten. Eine Abweichung von diesem Zeitraum ist nach Absprache auch möglich.\\nDie Wohnung ist möbliert und bestehendes Internet sowie Strom kann ebenfall...",
    "url": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung-zur-untermiete-in-potsdam/3599069443-203-7967",
-   "preco": 860.0,
+   "preco": 900.0,
    "area": 47.0,
    "quartos": 2.0,
    "local": "14478 Potsdam",
@@ -2787,7 +2787,7 @@
    "wbs": false,
    "primeira_vez": "2026-12-14",
    "ultima_vez": "2026-12-21",
-   "preco_anterior": null,
+   "preco_anterior": 860.0,
    "ativo": true
   },
   "ka-3599067092": {
@@ -3043,5 +3043,5 @@
    "ativo": false
   }
  },
- "execucoes": 83
+ "execucoes": 84
 }
