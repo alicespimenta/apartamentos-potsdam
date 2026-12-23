@@ -14,7 +14,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": true
   },
@@ -50,7 +50,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": true
   },
@@ -914,7 +914,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-11-13",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": false
   },
@@ -1184,7 +1184,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-15",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1360,11 +1360,11 @@
    "area": 51.91,
    "quartos": 2.0,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d0/d0eb96ca-ffd8-4339-900b-c5f141877b45?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/95/95b4e266-66ef-4bc0-b5d6-7b47f360c2a8?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-19",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1378,11 +1378,11 @@
    "area": 91.53,
    "quartos": 3.0,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d0/d01b78dc-3c70-42e6-b7c4-6616408417b6?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/92/92d5c5cc-b5c6-4f6e-9fc4-8b3da0e4e544?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-19",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1486,11 +1486,11 @@
    "area": 109.38,
    "quartos": 4.0,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cf/cfd481b8-5ed2-47a0-a024-ec4c2cf194f6?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f4/f45d8f91-66cb-4c32-9b25-fb1f804065d9?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-19",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1580,7 +1580,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-20",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1868,7 +1868,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-24",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1886,7 +1886,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-25",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2048,7 +2048,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-30",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2246,7 +2246,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-03",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2498,7 +2498,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-07",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2678,7 +2678,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-12",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2768,7 +2768,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-14",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2786,7 +2786,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-14",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": 860.0,
    "ativo": true
   },
@@ -2876,7 +2876,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-17",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": false
   },
@@ -2912,7 +2912,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-18",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2948,7 +2948,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-18",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2968,7 +2968,7 @@
    "primeira_vez": "2026-12-18",
    "ultima_vez": "2026-12-22",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3599921657": {
    "id": "ka-3599921657",
@@ -2984,7 +2984,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-18",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": true
   },
@@ -3002,7 +3002,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-19",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": true
   },
@@ -3020,7 +3020,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-20",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": true
   },
@@ -3034,11 +3034,11 @@
    "area": 47.76,
    "quartos": 2.0,
    "local": "14482 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/54/549baead-1051-497b-b025-bcc7c3820afa?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a9/a913a810-a5ea-478e-86c5-252c304ce915?rule=$_59.AUTO",
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-21",
-   "ultima_vez": "2026-12-22",
+   "ultima_vez": "2026-12-23",
    "preco_anterior": null,
    "ativo": false
   },
@@ -3048,18 +3048,54 @@
    "titulo": "Hier beginnt etwas Neues – Ihr Zuhause in Krampnitz",
    "resumo": "Die ersten bezugsfertigen Wohnungen befinden sich in denkmalgeschützen Bestandgebäuden. Die Wohnungen überzeugen mit durchdachten Grundrissen, großzügigen Raumhöhen und einer modernen, hochwertigen Ausstattung. Große Fensterflächen schaffen helle,...",
    "url": "https://www.kleinanzeigen.de/s-anzeige/hier-beginnt-etwas-neues-ihr-zuhause-in-krampnitz/3605551460-203-7966",
-   "preco": 1073.0,
+   "preco": 943.0,
    "area": 57.85,
    "quartos": 2.0,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d7/d7743d54-eeee-4caa-8256-7bb7452f279e?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/87/8756cf0a-7d42-4bfd-9c8a-5ed5dbec244e?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-22",
-   "ultima_vez": "2026-12-22",
-   "preco_anterior": null,
+   "ultima_vez": "2026-12-23",
+   "preco_anterior": 1073.0,
    "ativo": true
+  },
+  "ka-3606099684": {
+   "id": "ka-3606099684",
+   "site": "Kleinanzeigen",
+   "titulo": "Short-Term Accommodation Available in Potsdam [Female Only]",
+   "resumo": "Short-Term Accommodation Available in Potsdam (Female Tenant Preferred)\\n\\nAre you looking for a place to stay in Potsdam for a short period? A room is available in a two-room apartment from 12 March to 25 April.\\n\\nLocation: Saarmunder Straße 29, Pot...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/short-term-accommodation-available-in-potsdam-female-only-/3606099684-203-7967",
+   "preco": 450.0,
+   "area": 45.0,
+   "quartos": 2.0,
+   "local": "14478 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/58/5816a27d-985d-4dc4-ae31-6fd5f6386a3c?rule=$_59.AUTO",
+   "cozinha": "sem",
+   "wbs": false,
+   "primeira_vez": "2026-12-23",
+   "ultima_vez": "2026-12-23",
+   "preco_anterior": null,
+   "ativo": false
+  },
+  "ka-3606227598": {
+   "id": "ka-3606227598",
+   "site": "Kleinanzeigen",
+   "titulo": "Tolle Wohnung mit Terrasse und Garten !",
+   "resumo": "Freuen Sie sich auf die Besichtigung dieser wunderschönen 2-Zimmerwohnung mit Garten.\\nBitte beachten Sie, dass die Wohnung unrenoviert vermietet wird. Bei dem Foto des Wohnzimmers handelt es sich lediglich um ein Musterbild, da die Sanierungsarbei...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/tolle-wohnung-mit-terrasse-und-garten-/3606227598-203-7965",
+   "preco": 698.0,
+   "area": 50.37,
+   "quartos": 2.0,
+   "local": "14480 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5e/5e52a005-0b01-48a7-bbd0-fd60560b2566?rule=$_59.AUTO",
+   "cozinha": "sem",
+   "wbs": false,
+   "primeira_vez": "2026-12-23",
+   "ultima_vez": "2026-12-23",
+   "preco_anterior": null,
+   "ativo": false
   }
  },
- "execucoes": 86
+ "execucoes": 87
 }
