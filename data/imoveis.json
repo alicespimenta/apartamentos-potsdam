@@ -1186,7 +1186,7 @@
    "primeira_vez": "2026-11-15",
    "ultima_vez": "2026-12-25",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3573471752": {
    "id": "ka-3573471752",
@@ -1922,9 +1922,9 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-25",
-   "ultima_vez": "2026-12-01",
+   "ultima_vez": "2026-12-25",
    "preco_anterior": null,
-   "ativo": false
+   "ativo": true
   },
   "ka-3581893973": {
    "id": "ka-3581893973",
@@ -1958,9 +1958,9 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-26",
-   "ultima_vez": "2026-12-01",
+   "ultima_vez": "2026-12-25",
    "preco_anterior": null,
-   "ativo": false
+   "ativo": true
   },
   "ka-3583006637": {
    "id": "ka-3583006637",
@@ -2986,7 +2986,7 @@
    "primeira_vez": "2026-12-18",
    "ultima_vez": "2026-12-25",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3603549777": {
    "id": "ka-3603549777",
@@ -3115,5 +3115,5 @@
    "ativo": true
   }
  },
- "execucoes": 91
+ "execucoes": 92
 }
