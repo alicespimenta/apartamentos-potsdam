@@ -1102,19 +1102,19 @@
    "id": "ka-3557024362",
    "site": "Kleinanzeigen",
    "titulo": "Hier beginnt etwas Neues – Ihr Zuhause in Krampnitz",
-   "resumo": "Die ersten bezugsfertigen Wohnungen befinden sich in denkmalgeschützen Bestandgebäuden. Die Wohnungen überzeugen mit durchdachten Grundrissen, großzügigen Raumhöhen und einer modernen, hochwertigen Ausstattung. Große Fensterflächen schaffen helle,...",
+   "resumo": "Roter Klinker und darüber der weite blaue Himmel - Gleich zwei Seen befinden sich in der Nachbarschaft. So könnten Sie in Krampnitz wohnen. Die modernen Wohnungen befinden sich in historischen Gebäuden, die nur zwei Stockwerke hoch sind und insges...",
    "url": "https://www.kleinanzeigen.de/s-anzeige/hier-beginnt-etwas-neues-ihr-zuhause-in-krampnitz/3557024362-203-7966",
    "preco": 1128.0,
    "area": 100.63,
    "quartos": 3.5,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bb/bb332d6a-edf7-4a96-a36b-bb368c756ace?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b3/b3d40bba-3680-4ec4-8871-ba7aad8780cf?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-14",
-   "ultima_vez": "2026-12-14",
+   "ultima_vez": "2026-12-26",
    "preco_anterior": null,
-   "ativo": false
+   "ativo": true
   },
   "ka-3557024373": {
    "id": "ka-3557024373",
@@ -1366,7 +1366,7 @@
    "primeira_vez": "2026-11-19",
    "ultima_vez": "2026-12-26",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3575940528": {
    "id": "ka-3575940528",
@@ -1384,7 +1384,7 @@
    "primeira_vez": "2026-11-19",
    "ultima_vez": "2026-12-26",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3575940526": {
    "id": "ka-3575940526",
@@ -2248,7 +2248,7 @@
    "primeira_vez": "2026-12-03",
    "ultima_vez": "2026-12-26",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3590560808": {
    "id": "ka-3590560808",
@@ -3112,8 +3112,8 @@
    "primeira_vez": "2026-12-24",
    "ultima_vez": "2026-12-26",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   }
  },
- "execucoes": 93
+ "execucoes": 94
 }
