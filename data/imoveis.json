@@ -3113,7 +3113,25 @@
    "ultima_vez": "2026-12-26",
    "preco_anterior": null,
    "ativo": false
+  },
+  "wf-6b2e67b0f731e4e16cb55fa8": {
+   "id": "wf-6b2e67b0f731e4e16cb55fa8",
+   "site": "Wunderflats",
+   "titulo": "Bright, light-flooded 2-room top-floor apartment",
+   "resumo": "Disponível desde 2026-12-25",
+   "url": "https://wunderflats.com/en/furnished-apartment/bright-light-flooded-2-room-top-floor-apartment/6b2e67b0f731e4e16cb55fa8",
+   "preco": 1450.0,
+   "area": 49,
+   "quartos": 2,
+   "local": "Behlertstraße Potsdam",
+   "foto": "https://listingimages.wunderflats.com/ik7vs_Xt-jPbTy1qSMxNk-thumbnail.jpg",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-12-27",
+   "ultima_vez": "2026-12-27",
+   "preco_anterior": null,
+   "ativo": true
   }
  },
- "execucoes": 95
+ "execucoes": 96
 }
