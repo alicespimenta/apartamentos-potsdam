@@ -14,7 +14,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-27",
+   "ultima_vez": "2026-12-28",
    "preco_anterior": null,
    "ativo": true
   },
@@ -50,7 +50,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-27",
+   "ultima_vez": "2026-12-28",
    "preco_anterior": null,
    "ativo": true
   },
@@ -914,7 +914,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-11-13",
-   "ultima_vez": "2026-12-27",
+   "ultima_vez": "2026-12-28",
    "preco_anterior": null,
    "ativo": false
   },
@@ -1114,7 +1114,7 @@
    "primeira_vez": "2026-11-14",
    "ultima_vez": "2026-12-27",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3557024373": {
    "id": "ka-3557024373",
@@ -1492,7 +1492,7 @@
    "primeira_vez": "2026-11-19",
    "ultima_vez": "2026-12-27",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3576269145": {
    "id": "ka-3576269145",
@@ -1580,7 +1580,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-20",
-   "ultima_vez": "2026-12-27",
+   "ultima_vez": "2026-12-28",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1868,7 +1868,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-24",
-   "ultima_vez": "2026-12-27",
+   "ultima_vez": "2026-12-28",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1886,7 +1886,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-25",
-   "ultima_vez": "2026-12-27",
+   "ultima_vez": "2026-12-28",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1922,7 +1922,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-25",
-   "ultima_vez": "2026-12-27",
+   "ultima_vez": "2026-12-28",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1958,7 +1958,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-26",
-   "ultima_vez": "2026-12-27",
+   "ultima_vez": "2026-12-28",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2048,7 +2048,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-30",
-   "ultima_vez": "2026-12-27",
+   "ultima_vez": "2026-12-28",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2678,7 +2678,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-12",
-   "ultima_vez": "2026-12-27",
+   "ultima_vez": "2026-12-28",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2876,7 +2876,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-17",
-   "ultima_vez": "2026-12-26",
+   "ultima_vez": "2026-12-28",
    "preco_anterior": null,
    "ativo": false
   },
@@ -2912,7 +2912,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-18",
-   "ultima_vez": "2026-12-27",
+   "ultima_vez": "2026-12-28",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2948,7 +2948,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-18",
-   "ultima_vez": "2026-12-27",
+   "ultima_vez": "2026-12-28",
    "preco_anterior": null,
    "ativo": true
   },
@@ -3002,7 +3002,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-19",
-   "ultima_vez": "2026-12-27",
+   "ultima_vez": "2026-12-28",
    "preco_anterior": null,
    "ativo": true
   },
@@ -3022,7 +3022,7 @@
    "primeira_vez": "2026-12-20",
    "ultima_vez": "2026-12-27",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3604828618": {
    "id": "ka-3604828618",
@@ -3034,11 +3034,11 @@
    "area": 47.76,
    "quartos": 2.0,
    "local": "14482 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/99/9943cdc5-96e7-41ed-b3a0-0c3a475d66fe?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/27/276b8f7a-78cb-486b-98dd-c67015ee7870?rule=$_59.AUTO",
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-21",
-   "ultima_vez": "2026-12-27",
+   "ultima_vez": "2026-12-28",
    "preco_anterior": null,
    "ativo": false
   },
@@ -3058,7 +3058,7 @@
    "primeira_vez": "2026-12-22",
    "ultima_vez": "2026-12-27",
    "preco_anterior": 943.0,
-   "ativo": true
+   "ativo": false
   },
   "ka-3606099684": {
    "id": "ka-3606099684",
@@ -3088,11 +3088,11 @@
    "area": 50.37,
    "quartos": 2.0,
    "local": "14480 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ea/ea51ea91-5e71-4c66-b1bc-2e990598b5a5?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/be/be0d916c-b77b-4591-a49b-15f6919a8766?rule=$_59.AUTO",
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-23",
-   "ultima_vez": "2026-12-27",
+   "ultima_vez": "2026-12-28",
    "preco_anterior": null,
    "ativo": false
   },
@@ -3128,10 +3128,28 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-27",
-   "ultima_vez": "2026-12-27",
+   "ultima_vez": "2026-12-28",
+   "preco_anterior": null,
+   "ativo": true
+  },
+  "ka-3608662161": {
+   "id": "ka-3608662161",
+   "site": "Kleinanzeigen",
+   "titulo": "Zwischenmiete: Ruhige Maisonette-Wohnung mit Garten in Uni-Nähe",
+   "resumo": "Ich möchte meine Wohnung zwischen März bis Anfang Juni untervermieten, da ich für ein paar Monate ins Ausland gehen mag. Vorzugsweise vom 01.03.2027-31.05.2027 - könnten wir aber drüber reden und ggf. anpassen (auch längerer Zeitraum wäre möglich)...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/zwischenmiete-ruhige-maisonette-wohnung-mit-garten-in-uni-naehe/3608662161-203-7966",
+   "preco": 1250.0,
+   "area": 63.0,
+   "quartos": 2.5,
+   "local": "14476 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/78/78f29bb2-d91e-4a94-9ef2-6aa80755cca1?rule=$_59.AUTO",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-12-28",
+   "ultima_vez": "2026-12-28",
    "preco_anterior": null,
    "ativo": true
   }
  },
- "execucoes": 96
+ "execucoes": 97
 }
