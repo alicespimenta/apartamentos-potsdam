@@ -592,7 +592,7 @@
    "primeira_vez": "2026-11-08",
    "ultima_vez": "2026-12-29",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3565732229": {
    "id": "ka-3565732229",
@@ -1870,7 +1870,7 @@
    "primeira_vez": "2026-11-24",
    "ultima_vez": "2026-12-29",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3581819296": {
    "id": "ka-3581819296",
@@ -3088,7 +3088,7 @@
    "area": 50.37,
    "quartos": 2.0,
    "local": "14480 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/be/be0d916c-b77b-4591-a49b-15f6919a8766?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3d/3d651f0e-c174-4639-aada-66cd1715d982?rule=$_59.AUTO",
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-23",
@@ -3166,7 +3166,7 @@
    "primeira_vez": "2026-12-29",
    "ultima_vez": "2026-12-29",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3609669376": {
    "id": "ka-3609669376",
@@ -3178,7 +3178,7 @@
    "area": 75.55,
    "quartos": 3.0,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/19/19ed5d74-1395-485e-8f32-f7581698e25c?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/85633de8-1287-4035-a8ed-55c970ecd848?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-29",
@@ -3196,7 +3196,7 @@
    "area": 59.24,
    "quartos": 2.0,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/98/98436b45-0576-4a06-bc49-594ab5c9adbc?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/01/0160fe26-3ee8-4793-8bdd-6989b7f715a8?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-29",
@@ -3221,7 +3221,79 @@
    "ultima_vez": "2026-12-29",
    "preco_anterior": null,
    "ativo": true
+  },
+  "ka-3610156543": {
+   "id": "ka-3610156543",
+   "site": "Kleinanzeigen",
+   "titulo": "3 zimmer wohnung  potsdam west im zentrum",
+   "resumo": "Möblierte Wohnung abzugeben – ideale Gelegenheit für Wohnungssuchende!\\n\\nIch bin selbst derzeit Mieter dieser Wohnung und möchte aus persönlichen Gründen ausziehen. Daher suche ich zuverlässige und ernsthaft interessierte Nachmieter, die gerne die ...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-wohnung-potsdam-west-im-zentrum/3610156543-203-7962",
+   "preco": 866.0,
+   "area": 70.0,
+   "quartos": 3.0,
+   "local": "14467 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/da/dabdf447-bc25-4118-8131-5b5b5b738b72?rule=$_59.AUTO",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-12-29",
+   "ultima_vez": "2026-12-29",
+   "preco_anterior": null,
+   "ativo": true
+  },
+  "ka-3610327481": {
+   "id": "ka-3610327481",
+   "site": "Kleinanzeigen",
+   "titulo": "Hier möchte ich wohnen...",
+   "resumo": "Das Objekt wurde 1973 errichtet und in den Jahren 2002-2004 modernisiert. Es handelt sich um 5-geschössige Bauten mit innenliegenden = gefliesten Bädern und Tageslichtküchen mit Fliesenspiegel. Die Wohnungen sind mit Kunststoffisolierfenstern und ...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hier-moechte-ich-wohnen-/3610327481-203-7969",
+   "preco": 518.0,
+   "area": 60.85,
+   "quartos": 3.0,
+   "local": "14473 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/66/6621e39b-60af-4a8e-a8f3-1b3099f32864?rule=$_59.AUTO",
+   "cozinha": "sem",
+   "wbs": false,
+   "primeira_vez": "2026-12-29",
+   "ultima_vez": "2026-12-29",
+   "preco_anterior": null,
+   "ativo": false
+  },
+  "ka-3610319806": {
+   "id": "ka-3610319806",
+   "site": "Kleinanzeigen",
+   "titulo": "Ein neues Zuhause = nur noch einziehen!",
+   "resumo": "Es handelt sich um ein 15-geschossiges Hochhaus mit je 6 Wohnungen auf einer Etage. Die Wärmeversorgung erfolgt über Fernwärme. Die Bäder sind gefliest, die Küchen verfügen über einen objektseitigen Fliesenspiegel. Es stehen zwei Aufzüge zur Verfü...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/ein-neues-zuhause-nur-noch-einziehen-/3610319806-203-7969",
+   "preco": 624.0,
+   "area": 73.0,
+   "quartos": 3.0,
+   "local": "14473 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9e/9e165427-c501-4293-b4d9-69da5c5d71d7?rule=$_59.AUTO",
+   "cozinha": "sem",
+   "wbs": false,
+   "primeira_vez": "2026-12-29",
+   "ultima_vez": "2026-12-29",
+   "preco_anterior": null,
+   "ativo": false
+  },
+  "ka-3607937719": {
+   "id": "ka-3607937719",
+   "site": "Kleinanzeigen",
+   "titulo": "70m² eigene Etage & Bad in Babelsberg, ab 01.02.27 für 2 Jahre",
+   "resumo": "Ich vergebe ab dem 01.02.2027 (befristet auf 2 Jahre bis 31.01.2029) die Hälfte einer großzügigen, insgesamt 140 m² großen Gartenwohnung im Villenviertel Potsdam-Griebnitzsee (Nähe S-Bahnhof Griebnitzsee, direkte Anbindung nach Berlin-Wannsee/City...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/70m-eigene-etage-bad-in-babelsberg-ab-01-02-27-fuer-2-jahre/3607937719-203-7964",
+   "preco": 1100.0,
+   "area": 70.0,
+   "quartos": 2.0,
+   "local": "14482 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/09/09bc67e1-093e-445b-8e32-d195871564ee?rule=$_59.AUTO",
+   "cozinha": "citada",
+   "wbs": false,
+   "primeira_vez": "2026-12-29",
+   "ultima_vez": "2026-12-29",
+   "preco_anterior": null,
+   "ativo": true
   }
  },
- "execucoes": 98
+ "execucoes": 99
 }
