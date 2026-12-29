@@ -14,7 +14,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-28",
+   "ultima_vez": "2026-12-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -50,7 +50,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-28",
+   "ultima_vez": "2026-12-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -580,7 +580,7 @@
    "id": "ka-3565814351",
    "site": "Kleinanzeigen",
    "titulo": "Drei Zimmerwohnung in Mitte von Potsdam zum abgeben",
-   "resumo": "Ich möchte meine Dreizimmerwohnung abgeben mit einer ablöse. Die Besichtigung ist ab 3. Dezember. Die Voraussetzungen sind die erste paar Monate beziehungsweise 4-5 Monate als Untermieter hier zu bleiben, damit der Vermieter nach 4-5 Monate sie al...",
+   "resumo": "Wohnungsabgabe – 3-Zimmer-Wohnung in zentraler Lage\\n\\nDie Wohnung kann kurzfristig über eine Aufnahme als Nebenmieter übernommen werden. Nach einem Monat werde ich mich aus dem Mietvertrag herausnehmen, sodass Sie die Wohnung anschließend allein we...",
    "url": "https://www.kleinanzeigen.de/s-anzeige/drei-zimmerwohnung-in-mitte-von-potsdam-zum-abgeben/3565814351-203-7962",
    "preco": 866.0,
    "area": 69.9,
@@ -590,9 +590,9 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-08",
-   "ultima_vez": "2026-11-12",
+   "ultima_vez": "2026-12-29",
    "preco_anterior": null,
-   "ativo": false
+   "ativo": true
   },
   "ka-3565732229": {
    "id": "ka-3565732229",
@@ -914,7 +914,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-11-13",
-   "ultima_vez": "2026-12-28",
+   "ultima_vez": "2026-12-29",
    "preco_anterior": null,
    "ativo": false
   },
@@ -1580,7 +1580,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-20",
-   "ultima_vez": "2026-12-28",
+   "ultima_vez": "2026-12-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1868,7 +1868,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-24",
-   "ultima_vez": "2026-12-28",
+   "ultima_vez": "2026-12-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1886,7 +1886,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-25",
-   "ultima_vez": "2026-12-28",
+   "ultima_vez": "2026-12-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1922,7 +1922,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-25",
-   "ultima_vez": "2026-12-28",
+   "ultima_vez": "2026-12-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1958,7 +1958,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-26",
-   "ultima_vez": "2026-12-28",
+   "ultima_vez": "2026-12-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2048,7 +2048,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-30",
-   "ultima_vez": "2026-12-28",
+   "ultima_vez": "2026-12-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2678,7 +2678,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-12",
-   "ultima_vez": "2026-12-28",
+   "ultima_vez": "2026-12-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2914,7 +2914,7 @@
    "primeira_vez": "2026-12-18",
    "ultima_vez": "2026-12-28",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3602069465": {
    "id": "ka-3602069465",
@@ -2950,7 +2950,7 @@
    "primeira_vez": "2026-12-18",
    "ultima_vez": "2026-12-28",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3602008316": {
    "id": "ka-3602008316",
@@ -3002,7 +3002,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-19",
-   "ultima_vez": "2026-12-28",
+   "ultima_vez": "2026-12-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -3038,7 +3038,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-21",
-   "ultima_vez": "2026-12-28",
+   "ultima_vez": "2026-12-29",
    "preco_anterior": null,
    "ativo": false
   },
@@ -3092,7 +3092,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-23",
-   "ultima_vez": "2026-12-28",
+   "ultima_vez": "2026-12-29",
    "preco_anterior": null,
    "ativo": false
   },
@@ -3128,7 +3128,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-27",
-   "ultima_vez": "2026-12-28",
+   "ultima_vez": "2026-12-29",
    "preco_anterior": null,
    "ativo": true
   },
@@ -3146,10 +3146,82 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-28",
-   "ultima_vez": "2026-12-28",
+   "ultima_vez": "2026-12-29",
+   "preco_anterior": null,
+   "ativo": true
+  },
+  "ka-3609829938": {
+   "id": "ka-3609829938",
+   "site": "Kleinanzeigen",
+   "titulo": "modernisierte 3-Zimmer-Wohnung mit Balkon",
+   "resumo": "Diese modernisierte 3-Zimmer-Wohnung mit ca. 60 m² Wohnfläche liegt im 2. Obergeschoss eines Mehrfamilienhauses in Potsdam. Sie eignet sich gut für Paare, kleine Familien oder alle, die ein zusätzliches Arbeitszimmer brauchen.\\n\\nDer Balkon bietet P...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/modernisierte-3-zimmer-wohnung-mit-balkon/3609829938-203-7967",
+   "preco": 550.0,
+   "area": 60.0,
+   "quartos": 3.0,
+   "local": "14478 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4e/4ed7665f-0c48-48b0-8e1d-4f63dee79876?rule=$_59.AUTO",
+   "cozinha": "citada",
+   "wbs": false,
+   "primeira_vez": "2026-12-29",
+   "ultima_vez": "2026-12-29",
+   "preco_anterior": null,
+   "ativo": true
+  },
+  "ka-3609669376": {
+   "id": "ka-3609669376",
+   "site": "Kleinanzeigen",
+   "titulo": "Historischer Charme, moderne Ausstattung – Wohnen im autoarmen Krampnitz",
+   "resumo": "Die modernen Wohnungen befinden sich in historischen Gebäuden, die nur zwei Stockwerke hoch sind und insgesamt drei Wohnebenen durch ein bewohnbares Dachgeschoss beherbergen.\\nDie Klinkergebäude wurden im Rahmen der denkmalgerechten Sanierung überw...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/historischer-charme-moderne-ausstattung-wohnen-im-autoarmen-krampnitz/3609669376-203-7966",
+   "preco": 1096.0,
+   "area": 75.55,
+   "quartos": 3.0,
+   "local": "14476 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/19/19ed5d74-1395-485e-8f32-f7581698e25c?rule=$_59.AUTO",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-12-29",
+   "ultima_vez": "2026-12-29",
+   "preco_anterior": null,
+   "ativo": true
+  },
+  "ka-3609589250": {
+   "id": "ka-3609589250",
+   "site": "Kleinanzeigen",
+   "titulo": "Hochwertiges Wohnen in ruhiger, naturnaher Umgebung",
+   "resumo": "Die modernen Wohnungen befinden sich in historischen Gebäuden, die nur zwei Stockwerke hoch sind und insgesamt drei Wohnebenen durch ein bewohnbares Dachgeschoss beherbergen.\\nDie Klinkergebäude wurden im Rahmen der denkmalgerechten Sanierung überw...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/hochwertiges-wohnen-in-ruhiger-naturnaher-umgebung/3609589250-203-7966",
+   "preco": 889.0,
+   "area": 59.24,
+   "quartos": 2.0,
+   "local": "14476 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/98/98436b45-0576-4a06-bc49-594ab5c9adbc?rule=$_59.AUTO",
+   "cozinha": "confirmada",
+   "wbs": false,
+   "primeira_vez": "2026-12-29",
+   "ultima_vez": "2026-12-29",
+   "preco_anterior": null,
+   "ativo": true
+  },
+  "ka-3609444298": {
+   "id": "ka-3609444298",
+   "site": "Kleinanzeigen",
+   "titulo": "Schöne 3-Raum-Wohnung mit Balkon",
+   "resumo": "Wohnungstausch – Biete 3-Raum-Wohnung in Potsdam, suche Teltow, Ludwigsfelde oder Umgebung\\n\\nDa ich mich räumlich verkleinern und gerne in die Nähe von Teltow ziehen möchte, kommt für mich neben einer regulären Nachmietersuche auch ein Wohnungstaus...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/schoene-3-raum-wohnung-mit-balkon/3609444298-203-7967",
+   "preco": 650.0,
+   "area": 54.0,
+   "quartos": 3.0,
+   "local": "14478 Potsdam",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bc/bc34f5ca-649b-4ef0-adf5-fb0cdeb5145a?rule=$_59.AUTO",
+   "cozinha": "citada",
+   "wbs": false,
+   "primeira_vez": "2026-12-29",
+   "ultima_vez": "2026-12-29",
    "preco_anterior": null,
    "ativo": true
   }
  },
- "execucoes": 97
+ "execucoes": 98
 }
