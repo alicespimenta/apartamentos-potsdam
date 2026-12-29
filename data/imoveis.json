@@ -3004,7 +3004,7 @@
    "primeira_vez": "2026-12-19",
    "ultima_vez": "2026-12-29",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3604455164": {
    "id": "ka-3604455164",
@@ -3099,20 +3099,20 @@
   "ka-3606687954": {
    "id": "ka-3606687954",
    "site": "Kleinanzeigen",
-   "titulo": "Januar-September: möblierte 2 Zimmer Wohnung zur Zwischenmiete",
-   "resumo": "Wir sind recht spontan für ein paar Monate (bis zum 30.09.) nicht in Potsdam und vermieten unsere voll möblierte Wohnung in dieser Zeit befristet unter. Die Wohnung bietet alles was man braucht inkl. Wasch- und Spülmaschine, Geschirr, Handtücher e...",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/januar-september-moeblierte-2-zimmer-wohnung-zur-zwischenmiete/3606687954-203-7962",
+   "titulo": "Reserviert: möblierte 2 ZKB Wohnung zur Zwischenmiete 8,5 Monate",
+   "resumo": "***Die Wohnung ist bis zum 6.1. reserviert. Sollten die Interessenten abspringen, wären Besichtigungen ab dem 7.1. möglich.***\\n\\nWir sind recht spontan für ein paar Monate (bis zum 30.09.) nicht in Potsdam und vermieten unsere voll möblierte Wohnun...",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/reserviert-moeblierte-2-zkb-wohnung-zur-zwischenmiete-8-5-monate/3606687954-203-7962",
    "preco": 950.0,
    "area": 58.0,
    "quartos": 2.0,
    "local": "14467 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/94/94715e48-ec9b-468e-b1ea-35a0b6872cf0?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4b/4bd2eb34-9c53-4709-8296-447ab33de024?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-24",
-   "ultima_vez": "2026-12-26",
+   "ultima_vez": "2026-12-29",
    "preco_anterior": null,
-   "ativo": false
+   "ativo": true
   },
   "wf-6b2e67b0f731e4e16cb55fa8": {
    "id": "wf-6b2e67b0f731e4e16cb55fa8",
@@ -3238,7 +3238,7 @@
    "primeira_vez": "2026-12-29",
    "ultima_vez": "2026-12-29",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3610327481": {
    "id": "ka-3610327481",
@@ -3295,5 +3295,5 @@
    "ativo": true
   }
  },
- "execucoes": 99
+ "execucoes": 100
 }
