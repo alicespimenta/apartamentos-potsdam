@@ -14,7 +14,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "preco_anterior": null,
    "ativo": true
   },
@@ -50,7 +50,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-05",
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "preco_anterior": null,
    "ativo": true
   },
@@ -914,7 +914,7 @@
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-11-13",
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "preco_anterior": null,
    "ativo": false
   },
@@ -1580,7 +1580,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-20",
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1886,7 +1886,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-25",
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1922,7 +1922,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-25",
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "preco_anterior": null,
    "ativo": true
   },
@@ -1958,7 +1958,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-26",
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2048,7 +2048,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-30",
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "preco_anterior": null,
    "ativo": true
   },
@@ -2678,7 +2678,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-12",
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "preco_anterior": null,
    "ativo": true
   },
@@ -3088,20 +3088,20 @@
    "area": 50.37,
    "quartos": 2.0,
    "local": "14480 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3d/3d651f0e-c174-4639-aada-66cd1715d982?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/52/526e6852-06f5-47ff-8cf7-b0f519295877?rule=$_59.AUTO",
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-23",
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "preco_anterior": null,
    "ativo": false
   },
   "ka-3606687954": {
    "id": "ka-3606687954",
    "site": "Kleinanzeigen",
-   "titulo": "Reserviert: möblierte 2 ZKB Wohnung zur Zwischenmiete 8,5 Monate",
+   "titulo": "Möblierte 2 ZKB Wohnung zur Zwischenmiete 8,5 Monate (reserviert)",
    "resumo": "***Die Wohnung ist bis zum 6.1. reserviert. Sollten die Interessenten abspringen, wären Besichtigungen ab dem 7.1. möglich.***\\n\\nWir sind recht spontan für ein paar Monate (bis zum 30.09.) nicht in Potsdam und vermieten unsere voll möblierte Wohnun...",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/reserviert-moeblierte-2-zkb-wohnung-zur-zwischenmiete-8-5-monate/3606687954-203-7962",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/moeblierte-2-zkb-wohnung-zur-zwischenmiete-8-5-monate-reserviert-/3606687954-203-7962",
    "preco": 950.0,
    "area": 58.0,
    "quartos": 2.0,
@@ -3110,7 +3110,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-24",
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "preco_anterior": null,
    "ativo": true
   },
@@ -3128,7 +3128,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-27",
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "preco_anterior": null,
    "ativo": true
   },
@@ -3146,7 +3146,7 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-28",
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "preco_anterior": null,
    "ativo": true
   },
@@ -3178,11 +3178,11 @@
    "area": 75.55,
    "quartos": 3.0,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/85633de8-1287-4035-a8ed-55c970ecd848?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/10/109f1284-9e0a-433f-97bc-c4ef3f68499a?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-29",
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "preco_anterior": null,
    "ativo": true
   },
@@ -3196,11 +3196,11 @@
    "area": 59.24,
    "quartos": 2.0,
    "local": "14476 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/01/0160fe26-3ee8-4793-8bdd-6989b7f715a8?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e8/e8290c23-06e3-4d5a-80a2-0f0251bde9e3?rule=$_59.AUTO",
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-12-29",
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "preco_anterior": null,
    "ativo": true
   },
@@ -3220,7 +3220,7 @@
    "primeira_vez": "2026-12-29",
    "ultima_vez": "2026-12-29",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3610156543": {
    "id": "ka-3610156543",
@@ -3268,11 +3268,11 @@
    "area": 73.0,
    "quartos": 3.0,
    "local": "14473 Potsdam",
-   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9e/9e165427-c501-4293-b4d9-69da5c5d71d7?rule=$_59.AUTO",
+   "foto": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c3/c31b365e-eb9b-4b74-9d33-5b44c6f2faa2?rule=$_59.AUTO",
    "cozinha": "sem",
    "wbs": false,
    "primeira_vez": "2026-12-29",
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "preco_anterior": null,
    "ativo": false
   },
@@ -3290,10 +3290,10 @@
    "cozinha": "citada",
    "wbs": false,
    "primeira_vez": "2026-12-29",
-   "ultima_vez": "2026-12-29",
+   "ultima_vez": "2026-12-30",
    "preco_anterior": null,
    "ativo": true
   }
  },
- "execucoes": 100
+ "execucoes": 101
 }
