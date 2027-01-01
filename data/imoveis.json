@@ -608,9 +608,9 @@
    "cozinha": "confirmada",
    "wbs": false,
    "primeira_vez": "2026-11-08",
-   "ultima_vez": "2026-11-12",
+   "ultima_vez": "2027-01-01",
    "preco_anterior": null,
-   "ativo": false
+   "ativo": true
   },
   "ka-3566171802": {
    "id": "ka-3566171802",
@@ -3310,7 +3310,7 @@
    "primeira_vez": "2026-12-31",
    "ultima_vez": "2027-01-01",
    "preco_anterior": null,
-   "ativo": true
+   "ativo": false
   },
   "ka-3611863327": {
    "id": "ka-3611863327",
@@ -3331,5 +3331,5 @@
    "ativo": false
   }
  },
- "execucoes": 105
+ "execucoes": 106
 }
